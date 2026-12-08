@@ -1,4 +1,4 @@
-# Customer Segmentation Using RFM and K-Means
+# Customer Segmentation and Behavioral Pattern Analysis
 
 A customer behavioral analysis project that applies **RFM (Recency, Frequency, Monetary)** analysis and **K-Means Clustering** to identify customer segments based on their purchasing behavior. The project also includes an interactive dashboard built with Streamlit for exploring customer segmentation results.
 
